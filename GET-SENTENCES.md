@@ -2,7 +2,7 @@ GET:/sentences
 
 RETURN:
 
-`{
+``{
   "sentences" : [ {
     "id" : 3,
     "name" : "Come to that table",
@@ -137,4 +137,4 @@ RETURN:
     "array_id" : 21
   } ],
   "response_code" : 16
-}`
+}``
