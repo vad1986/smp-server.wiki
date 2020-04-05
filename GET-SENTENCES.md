@@ -1,6 +1,7 @@
 GET:/sentences
 
 RETURN:
+
 `{
   "sentences" : [ {
     "id" : 3,
@@ -137,4 +138,3 @@ RETURN:
   } ],
   "response_code" : 16
 }`
-
