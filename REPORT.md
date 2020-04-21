@@ -10,7 +10,7 @@ POST: /report
 
    ``"group":0,             //IF(FOR 1 USER)->group=0 ``
 
-                           ``//IF(FOR department USER)>group=departmentID``
+           ``//IF(FOR department USER)>group=departmentID``
 
    ``"id":2,                //USERD ID.   ONLY WHEN FOR ONE USER. ELSE =0 
                              ``
