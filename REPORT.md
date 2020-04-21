@@ -8,11 +8,11 @@ POST: /report
 
    ``"to_date_time":"2022-10-23 12:46:00",   //END``
 
-   ``"group":0,                              //IF(FOR 1 USER)->group=0 ``
+   ``"group":0,             //IF(FOR 1 USER)->group=0 ``
 
-                                          ``//IF(FOR department USER)>group=departmentID``
+                           ``//IF(FOR department USER)>group=departmentID``
 
-   ``"id":2,                                 //USERD ID.   ONLY WHEN FOR ONE USER. ELSE =0 
+   ``"id":2,                //USERD ID.   ONLY WHEN FOR ONE USER. ELSE =0 
                              ``
    ``"mail":"vad.nuskin@gmail.com"``
 ``}``
